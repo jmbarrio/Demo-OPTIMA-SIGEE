@@ -1,0 +1,6 @@
+{
+  "name": "SIGEE-AGE · Planificación de Rehabilitaciones Energéticas",
+  "description": "Módulo de planificación de rehabilitaciones energéticas y cumplimiento del artículo 6 de la Directiva (UE) 2023/1791 para edificios de la Administración General del Estado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
