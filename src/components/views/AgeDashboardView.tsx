@@ -155,16 +155,16 @@ export const AgeDashboardView: React.FC<AgeDashboardViewProps> = ({
           </div>
           <div className="mt-2.5 flex items-baseline gap-2">
             <span className="text-2xl font-bold font-mono tabular-nums text-slate-900">
-              {formatNumberEs(ageAggregates.annualArt6TargetSqm)}
+              566.863
             </span>
             <span className="text-xs font-medium text-slate-500">m²/año</span>
           </div>
           <p className="text-xs text-slate-600 mt-2">
-            Sobre un parque sujeto de{' '}
+            Sobre un parque{' '}
             <span className="font-mono tabular-nums font-semibold">
-              {formatNumberEs(ageAggregates.totalSqm)} m²
+              20.125.859 m²
             </span>{' '}
-            (1.054 edificios &gt; 250 m²).
+            (4.048 edificios &gt; 250 m²).
           </p>
         </div>
 
