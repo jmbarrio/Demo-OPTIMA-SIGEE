@@ -68,7 +68,7 @@ export const Layout: React.FC<LayoutProps> = ({
           </svg>
           <div>
             <div className="text-base font-bold tracking-tight text-white leading-none">
-              SIGEE-AGE
+              OPTIMA-AGE
             </div>
             <div className="text-[11px] text-slate-300 mt-1">
               Planificación Energética
